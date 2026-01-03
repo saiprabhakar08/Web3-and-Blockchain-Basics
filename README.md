@@ -43,7 +43,7 @@ The objective of this task is to gain hands-on experience with:
 The complete task documentation, screenshots, technical summary, and reflection are available in the PDF below:
 
 🔗 **Google Drive Link (Public View):**  
-👉 _PASTE YOUR DRIVE LINK HERE_
+👉 https://drive.google.com/file/d/1qsdU-T9Du4u-2VyNp43LoNSYlZO3bZ3H/view?usp=sharing
 
 > Note: The link is set to **“Anyone with the link can view”** as per submission guidelines.
 
